@@ -1,0 +1,2 @@
+## How to use the Auto Miner
+To create a new mine, stand where you want the entrance to be and type "mine" in chat. If you installed it correctly, the agent should teleport to you and start mining down. after a few minutes, the agent will teleport back to you and give you all of its resources that it gathered and it will go mining again. Periodically, you will need to find a new place to start a mine
