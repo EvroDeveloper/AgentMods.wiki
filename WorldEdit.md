@@ -13,4 +13,4 @@ To make a line, just do "\\\line" and then the numeric ID like when filling an a
 
 ## Making Circles and Spheres
 To make a sphere, the command is "\\\sphere [block_id] [block_data] [radius]", and to make a circle, the command is "\\\circle [block_id] [block_data] [radius]" The radius is the distance from the center that the circle or sphere is.
-### **NOTE: The larger sphere you make, the longer it will take to build**
+### **NOTE: The larger sphere you make, the longer it will take to build, because it places 20 blocks per second**
